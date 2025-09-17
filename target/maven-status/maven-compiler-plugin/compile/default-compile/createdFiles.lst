@@ -1,0 +1,8 @@
+POM\AbstractComponents\AbstractComponent.class
+POM\pageobjects\CheckoutPage.class
+POM\pageobjects\OrdersPage.class
+POM\pageobjects\CartPage.class
+POM\resources\ExtentReporterNG.class
+POM\pageobjects\ConfirmationPage.class
+POM\pageobjects\ProductCatalogue.class
+POM\pageobjects\LandingPage.class
