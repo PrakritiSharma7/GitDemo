@@ -11,5 +11,10 @@ public class GITprac {
 		System.out.println("Sharma");
 		
 	}
+	
+	@Test
+	public void APITest() {
+		System.out.println("VANSHAJ IS CRAZY");
+	}
 
 }
